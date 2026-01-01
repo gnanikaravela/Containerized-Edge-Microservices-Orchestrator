@@ -1,0 +1,13 @@
+{
+  "$schema-version": "0.0.1",
+  "description": "Processor module",
+  "image": {
+    "repository": "processor_module",
+    "tag": {
+      "version": "1.0",
+      "platforms": {
+        "amd64": "Dockerfile"
+      }
+    }
+  }
+}
